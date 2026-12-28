@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://circleconure13.github.io/windows-game-cleaner-tool-removes-temp-files/sitemap.xml
